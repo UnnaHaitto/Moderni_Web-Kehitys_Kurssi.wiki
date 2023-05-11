@@ -6,3 +6,5 @@ Lorem Ipsumia saa generaattorista (hakusanat "lorem ipsum generator"). Tekstiä 
 
 Vihje: ylänavista kannattaa tehdä kaksi versiota (pudotusvalikko ja tavallinen) ja piilottaa väärä display: none -määreellä.
 
+# LAITA TÄHÄN LINKKI KUVAAN CODE OSASTA KUN OLET COMMITANNUT SEURAAVAN PROJEKTIN!!
+
