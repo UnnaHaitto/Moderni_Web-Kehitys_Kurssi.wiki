@@ -2,9 +2,7 @@
 
 ## TEHTÄVÄ I
 
-Tehtävässä piti luoda responsiivinen sivusto (käyttäen HTML JA CSS3) joka näyttää samalta kuin ohjeessa
-
-[Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/HTML5-CSS3-TEHT%C3%84V%C3%84_I)
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Teht%C3%A4v%C3%A4nanto-HTML-CSS3-TEHT%C3%84V%C3%84-I) || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/HTML5-CSS3-TEHT%C3%84V%C3%84_I)
 
 Loin ensin HTML:n kautta tekstit sivustolle ja lajittelin ne osiin. 
 
