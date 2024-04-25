@@ -1,3 +1,3 @@
 Toteuta alla olevan kuvan mukainen asemointi. Tyyliohjeita kuvan alapuolella.
 
-![Kuvat tehtävästä](https://filerepository.itslearning.com/d6ae779f-f4a3-4e0c-8ee7-deff23dc5ee6?Token=TEUGAKIIAACsbm9lAAAAACAAcKrR4zsqrVoKK6pU-qdgSjCD6YTp5VQVXDdNsSOEKOcAAA)
+![Kuvat tehtävästä](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/blob/master/Teht%C3%A4v%C3%A4nannot/responsiivinen3.png)
