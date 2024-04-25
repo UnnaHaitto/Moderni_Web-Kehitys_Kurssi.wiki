@@ -18,7 +18,7 @@
 # PHP
 
 ## Portfoliotehtävä I
-[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-I) || [Toteutus]()
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-I) || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/PHP/uutissivusto)
 
 ## Portfoliotehtävä II
 [Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-II) || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/PHP/kysymyspalsta)
