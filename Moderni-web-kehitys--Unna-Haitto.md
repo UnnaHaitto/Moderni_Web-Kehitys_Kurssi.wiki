@@ -13,15 +13,15 @@
 # jQuery
 
 ## Kuvakaruselli
-[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Teht%C3%A4v%C3%A4nanto-kuvakaruselli) || [Toteutus]
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Teht%C3%A4v%C3%A4nanto-kuvakaruselli) || [Toteutus]()
 
 # PHP
 
 ## Portfoliotehtävä I
-[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-I) || [Toteutus]
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-I) || [Toteutus]()
 
 ## Portfoliotehtävä II
-[Tehtävänanto](
+[Tehtävänanto]() || [Toteutus]()
 
 # AJAX TEHTÄVÄT
 ## KOMMENTOINTISIVUSTO
