@@ -21,7 +21,7 @@
 [Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-I) || [Toteutus]()
 
 ## Portfoliotehtävä II
-[Tehtävänanto]() || [Toteutus]()
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/PHP-portfolioteht%C3%A4v%C3%A4-II) || [Toteutus]()
 
 # AJAX TEHTÄVÄT
 ## KOMMENTOINTISIVUSTO
