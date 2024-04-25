@@ -1,0 +1,1 @@
+Suunnittele ja toteuta pieni neuvontapalsta, jossa kuka tahansa voi esittää kysymyksen ja vastata toisten kysymyksiin. Samaan kysymykseen voi olla monta vastausta.
