@@ -13,7 +13,7 @@
 # jQuery
 
 ## Kuvakaruselli
-[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Teht%C3%A4v%C3%A4nanto-kuvakaruselli) || [Toteutus]()
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Teht%C3%A4v%C3%A4nanto-kuvakaruselli) || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/jQuery/Kuvakaruselli)
 
 # PHP
 
