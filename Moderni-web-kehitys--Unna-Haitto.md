@@ -25,9 +25,9 @@
 
 # AJAX TEHTÄVÄT
 ## KOMMENTOINTISIVUSTO
-[Tehtävänanto] || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/AJAX/Kommentointisivusto)
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Kommentointisivusto) || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/AJAX/Kommentointisivusto)
 
 ## Chat-huone
-[Tehtävänanto] || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/AJAX/Chat-huone)
+[Tehtävänanto](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/wiki/Chat%E2%80%90huone) || [Toteutus](https://github.com/UnnaHaitto/Moderni_Web-Kehitys_Kurssi/tree/master/AJAX/Chat-huone)
 
 
